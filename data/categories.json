@@ -1,0 +1,14 @@
+[
+  { "id": "all", "label": "전체" },
+  { "id": "music", "label": "음악" },
+  { "id": "gaming", "label": "게임" },
+  { "id": "news", "label": "뉴스" },
+  { "id": "sports", "label": "스포츠" },
+  { "id": "education", "label": "교육" },
+  { "id": "entertainment", "label": "엔터테인먼트" },
+  { "id": "cooking", "label": "요리" },
+  { "id": "travel", "label": "여행" },
+  { "id": "tech", "label": "기술" },
+  { "id": "vlog", "label": "브이로그" },
+  { "id": "programming", "label": "프로그래밍" }
+]

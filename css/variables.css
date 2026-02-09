@@ -1,0 +1,66 @@
+/* ========================================
+   variables.css - 유튜브 디자인 토큰
+   ======================================== */
+
+:root {
+  /* 브랜드 색상 */
+  --color-primary: #ff0000;
+  --color-primary-hover: #cc0000;
+
+  /* 배경 색상 */
+  --color-bg: #f9f9f9;
+  --color-bg-white: #ffffff;
+  --color-bg-hover: #f2f2f2;
+  --color-bg-elevated: #ffffff;
+
+  /* 텍스트 색상 */
+  --color-black: #0f0f0f;
+  --color-gray: #606060;
+  --color-gray-light: #aaaaaa;
+  --color-link: #065fd4;
+
+  /* 칩(카테고리) */
+  --color-chip-bg: #f2f2f2;
+  --color-chip-bg-hover: #e5e5e5;
+  --color-chip-active-bg: #0f0f0f;
+  --color-chip-active-text: #ffffff;
+
+  /* 보더 */
+  --color-border: #e5e5e5;
+  --color-border-light: #0000001a;
+
+  /* 레이아웃 크기 */
+  --header-height: 56px;
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 72px;
+
+  /* 폰트 크기 */
+  --font-xs: 12px;
+  --font-sm: 13px;
+  --font-md: 14px;
+  --font-lg: 16px;
+  --font-xl: 18px;
+  --font-2xl: 20px;
+  --font-3xl: 24px;
+
+  /* 간격 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  /* 둥근 모서리 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 50%;
+
+  /* 그림자 */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 32px rgba(0, 0, 0, 0.1);
+
+  /* 트랜지션 */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}

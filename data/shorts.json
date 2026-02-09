@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s1",
+    "channelId": "channel1",
+    "channelName": "코딩하는 재원",
+    "title": "CSS 한 줄로 반응형 만들기 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=50",
+    "views": 45000,
+    "duration": "0:58"
+  },
+  {
+    "id": "s2",
+    "channelId": "channel3",
+    "channelName": "게임왕 김철수",
+    "title": "마크 건축 꿀팁 30초 정리 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=51",
+    "views": 123000,
+    "duration": "0:30"
+  },
+  {
+    "id": "s3",
+    "channelId": "channel4",
+    "channelName": "오늘의 요리",
+    "title": "전자레인지 계란찜 1분 레시피 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=52",
+    "views": 890000,
+    "duration": "0:45"
+  },
+  {
+    "id": "s4",
+    "channelId": "channel2",
+    "channelName": "뮤직 스튜디오",
+    "title": "기타 코드 3개로 100곡 연주하기 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=53",
+    "views": 234000,
+    "duration": "0:55"
+  },
+  {
+    "id": "s5",
+    "channelId": "channel5",
+    "channelName": "여행하는 민지",
+    "title": "부산 해운대 야경 타임랩스 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=54",
+    "views": 67800,
+    "duration": "0:22"
+  },
+  {
+    "id": "s6",
+    "channelId": "channel1",
+    "channelName": "코딩하는 재원",
+    "title": "JavaScript 화살표 함수 10초 설명 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=55",
+    "views": 78900,
+    "duration": "0:15"
+  },
+  {
+    "id": "s7",
+    "channelId": "channel3",
+    "channelName": "게임왕 김철수",
+    "title": "발로란트 에이스 클립 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=56",
+    "views": 456000,
+    "duration": "0:35"
+  },
+  {
+    "id": "s8",
+    "channelId": "channel4",
+    "channelName": "오늘의 요리",
+    "title": "라면 맛있게 끓이는 비법 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=57",
+    "views": 1200000,
+    "duration": "0:42"
+  },
+  {
+    "id": "s9",
+    "channelId": "channel5",
+    "channelName": "여행하는 민지",
+    "title": "비행기 창밖 풍경 모음 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=58",
+    "views": 345000,
+    "duration": "0:28"
+  },
+  {
+    "id": "s10",
+    "channelId": "channel2",
+    "channelName": "뮤직 스튜디오",
+    "title": "30초 피아노 즉흥 연주 #shorts",
+    "thumbnail": "https://picsum.photos/270/480?random=59",
+    "views": 189000,
+    "duration": "0:30"
+  }
+]

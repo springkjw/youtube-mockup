@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>비디오 카드 데모</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <style>
+    body {
+      padding: var(--spacing-xl);
+      padding-top: calc(var(--header-height) + var(--spacing-xl));
+    }
+    .demo-section {
+      max-width: 800px;
+      margin: 0 auto var(--spacing-xl);
+    }
+    .demo-title {
+      font-size: var(--font-2xl);
+      font-weight: 700;
+      margin-bottom: var(--spacing-sm);
+      color: var(--color-black);
+    }
+    .demo-subtitle {
+      font-size: var(--font-lg);
+      font-weight: 600;
+      margin: var(--spacing-xl) 0 var(--spacing-md);
+      color: var(--color-black);
+    }
+    .demo-description {
+      color: var(--color-gray);
+      margin-bottom: var(--spacing-xl);
+      line-height: 1.6;
+    }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-xl);
+    }
+    .demo-shorts {
+      display: flex;
+      gap: var(--spacing-lg);
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-section">
+    <h1 class="demo-title">비디오 카드 컴포넌트 데모</h1>
+    <p class="demo-description">
+      유튜브에서 사용되는 비디오 카드와 Shorts 카드의 정적 데모입니다.
+    </p>
+
+    <!-- 일반 비디오 카드 -->
+    <h2 class="demo-subtitle">1. 비디오 카드 (16:9)</h2>
+    <div class="demo-grid">
+      <article class="video-card">
+        <div class="video-card__thumbnail">
+          <img src="https://picsum.photos/640/360?random=99" alt="썸네일">
+          <span class="video-card__duration">32:15</span>
+        </div>
+        <div class="video-card__info">
+          <img src="https://i.pravatar.cc/150?img=11" alt="아바타" class="video-card__avatar">
+          <div class="video-card__details">
+            <h3 class="video-card__title">HTML/CSS/JS만으로 유튜브 클론 만들기 - 초보자 가이드</h3>
+            <a href="#" class="video-card__channel">
+              코딩하는 재원 <span class="verified-badge">✓</span>
+            </a>
+            <div class="video-card__meta">조회수 1.5만회 · 2주 전</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-card__thumbnail">
+          <img src="https://picsum.photos/640/360?random=98" alt="썸네일">
+          <span class="video-card__duration">8:32</span>
+        </div>
+        <div class="video-card__info">
+          <img src="https://i.pravatar.cc/150?img=44" alt="아바타" class="video-card__avatar">
+          <div class="video-card__details">
+            <h3 class="video-card__title">15분 만에 완성하는 김치볶음밥</h3>
+            <a href="#" class="video-card__channel">오늘의 요리</a>
+            <div class="video-card__meta">조회수 23.4만회 · 1개월 전</div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Shorts 카드 -->
+    <h2 class="demo-subtitle">2. Shorts 카드 (9:16)</h2>
+    <div class="demo-shorts">
+      <article class="shorts-card">
+        <div class="shorts-card__thumbnail">
+          <img src="https://picsum.photos/270/480?random=97" alt="Shorts">
+          <div class="shorts-card__overlay">
+            <h3 class="shorts-card__title">CSS 한 줄로 반응형 만들기</h3>
+            <div class="shorts-card__views">조회수 4.5만회</div>
+          </div>
+        </div>
+      </article>
+      <article class="shorts-card">
+        <div class="shorts-card__thumbnail">
+          <img src="https://picsum.photos/270/480?random=96" alt="Shorts">
+          <div class="shorts-card__overlay">
+            <h3 class="shorts-card__title">라면 맛있게 끓이는 비법</h3>
+            <div class="shorts-card__views">조회수 120만회</div>
+          </div>
+        </div>
+      </article>
+      <article class="shorts-card">
+        <div class="shorts-card__thumbnail">
+          <img src="https://picsum.photos/270/480?random=95" alt="Shorts">
+          <div class="shorts-card__overlay">
+            <h3 class="shorts-card__title">부산 해운대 야경 타임랩스</h3>
+            <div class="shorts-card__views">조회수 6.7만회</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+</body>
+</html>

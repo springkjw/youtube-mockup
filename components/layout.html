@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>레이아웃 데모</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <style>
+    .demo-content {
+      padding: var(--spacing-xl);
+    }
+    .demo-box {
+      background: var(--color-chip-bg);
+      border: 2px dashed var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--spacing-xl);
+      text-align: center;
+      color: var(--color-gray);
+      font-size: var(--font-lg);
+    }
+    .demo-title {
+      font-size: var(--font-2xl);
+      font-weight: 700;
+      margin-bottom: var(--spacing-lg);
+      color: var(--color-black);
+    }
+    .demo-description {
+      margin-bottom: var(--spacing-xl);
+      color: var(--color-gray);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="header__start">
+      <button class="header__menu-btn" id="menu-btn">☰</button>
+      <a href="../home.html" class="header__logo">
+        <span class="header__logo-icon">▶</span>
+        <span>YouTube</span>
+      </a>
+    </div>
+    <div class="header__center">
+      <form class="header__search-form">
+        <input type="text" class="header__search-input" placeholder="검색">
+        <button type="submit" class="header__search-btn">🔍</button>
+      </form>
+    </div>
+    <div class="header__end">
+      <button class="header__icon-btn">➕</button>
+      <button class="header__icon-btn">🔔</button>
+      <img src="https://i.pravatar.cc/150?img=68" alt="프로필" class="header__avatar">
+    </div>
+  </header>
+
+  <!-- 사이드바 -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar__section">
+      <a href="../home.html" class="sidebar__item sidebar__item--active">
+        <span class="sidebar__item-icon">🏠</span>
+        <span class="sidebar__item-text">홈</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">🔥</span>
+        <span class="sidebar__item-text">Shorts</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">📺</span>
+        <span class="sidebar__item-text">구독</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- 메인 -->
+  <main class="main">
+    <div class="demo-content">
+      <h1 class="demo-title">공통 레이아웃 데모</h1>
+      <p class="demo-description">
+        유튜브의 3가지 핵심 레이아웃 컴포넌트를 확인할 수 있습니다:<br>
+        1. <strong>헤더</strong> - 상단 고정, 3영역(메뉴+로고 / 검색 / 아이콘+프로필)<br>
+        2. <strong>사이드바</strong> - 좌측 고정, 240px (접힘 시 72px)<br>
+        3. <strong>메인</strong> - 사이드바 오른쪽, 헤더 아래<br><br>
+        왼쪽 상단의 ☰ 버튼을 클릭하여 사이드바 토글을 테스트해보세요!
+      </p>
+      <div class="demo-box">
+        이 영역이 메인 콘텐츠 영역입니다.<br>
+        margin-left: 240px (사이드바 너비)<br>
+        padding-top: 56px (헤더 높이)
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/common.js"></script>
+</body>
+</html>

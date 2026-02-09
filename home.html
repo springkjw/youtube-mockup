@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ── 헤더 ── -->
+  <header class="header">
+    <div class="header__start">
+      <button class="header__menu-btn" id="menu-btn" aria-label="메뉴">☰</button>
+      <a href="home.html" class="header__logo">
+        <span class="header__logo-icon">▶</span>
+        <span>YouTube</span>
+      </a>
+    </div>
+    <div class="header__center">
+      <form class="header__search-form" id="search-form">
+        <input type="text" class="header__search-input" placeholder="검색">
+        <button type="submit" class="header__search-btn" aria-label="검색">🔍</button>
+      </form>
+    </div>
+    <div class="header__end">
+      <button class="header__icon-btn" aria-label="만들기">➕</button>
+      <button class="header__icon-btn" aria-label="알림">🔔</button>
+      <img src="https://i.pravatar.cc/150?img=68" alt="프로필" class="header__avatar">
+    </div>
+  </header>
+
+  <!-- ── 사이드바 ── -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar__section">
+      <a href="home.html" class="sidebar__item sidebar__item--active">
+        <span class="sidebar__item-icon">🏠</span>
+        <span class="sidebar__item-text">홈</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">🔥</span>
+        <span class="sidebar__item-text">Shorts</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">📺</span>
+        <span class="sidebar__item-text">구독</span>
+      </a>
+    </div>
+    <div class="sidebar__section">
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">📁</span>
+        <span class="sidebar__item-text">보관함</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">⏱️</span>
+        <span class="sidebar__item-text">시청 기록</span>
+      </a>
+    </div>
+    <div class="sidebar__section">
+      <h3 class="sidebar__section-title">구독</h3>
+      <a href="channel.html?id=channel1" class="sidebar__item">
+        <img src="https://i.pravatar.cc/150?img=11" alt="" class="sidebar__channel-avatar">
+        <span class="sidebar__item-text">코딩하는 재원</span>
+      </a>
+      <a href="channel.html?id=channel2" class="sidebar__item">
+        <img src="https://i.pravatar.cc/150?img=23" alt="" class="sidebar__channel-avatar">
+        <span class="sidebar__item-text">뮤직 스튜디오</span>
+      </a>
+      <a href="channel.html?id=channel3" class="sidebar__item">
+        <img src="https://i.pravatar.cc/150?img=33" alt="" class="sidebar__channel-avatar">
+        <span class="sidebar__item-text">게임왕 김철수</span>
+      </a>
+      <a href="channel.html?id=channel4" class="sidebar__item">
+        <img src="https://i.pravatar.cc/150?img=44" alt="" class="sidebar__channel-avatar">
+        <span class="sidebar__item-text">오늘의 요리</span>
+      </a>
+      <a href="channel.html?id=channel5" class="sidebar__item">
+        <img src="https://i.pravatar.cc/150?img=5" alt="" class="sidebar__channel-avatar">
+        <span class="sidebar__item-text">여행하는 민지</span>
+      </a>
+    </div>
+    <div class="sidebar__section">
+      <h3 class="sidebar__section-title">탐색</h3>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">🔥</span>
+        <span class="sidebar__item-text">인기 급상승</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">🎵</span>
+        <span class="sidebar__item-text">음악</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">🎮</span>
+        <span class="sidebar__item-text">게임</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <span class="sidebar__item-icon">📰</span>
+        <span class="sidebar__item-text">뉴스</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── 메인 콘텐츠 ── -->
+  <main class="main">
+    <!-- 카테고리 칩 -->
+    <div class="category-bar" id="category-bar"></div>
+
+    <!-- 비디오 그리드 -->
+    <section class="video-section">
+      <div class="video-grid" id="video-grid"></div>
+    </section>
+
+    <!-- Shorts 섹션 -->
+    <section class="shorts-section">
+      <h2 class="shorts-section__title">
+        <span class="shorts-section__icon">🔥</span>
+        Shorts
+      </h2>
+      <div class="shorts-grid" id="shorts-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

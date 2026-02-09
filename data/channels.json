@@ -1,0 +1,62 @@
+[
+  {
+    "id": "channel1",
+    "name": "코딩하는 재원",
+    "handle": "@coding_jaewon",
+    "avatar": "https://i.pravatar.cc/150?img=11",
+    "banner": "https://picsum.photos/1200/200?random=100",
+    "description": "프론트엔드 개발 튜토리얼과 코딩 브이로그를 올리는 채널입니다. HTML, CSS, JavaScript부터 React, Vue까지 다양한 웹 개발 콘텐츠를 만들고 있습니다.",
+    "subscribers": 12400,
+    "videoCount": 48,
+    "isVerified": true,
+    "joinDate": "2022-03-15"
+  },
+  {
+    "id": "channel2",
+    "name": "뮤직 스튜디오",
+    "handle": "@music_studio_kr",
+    "avatar": "https://i.pravatar.cc/150?img=23",
+    "banner": "https://picsum.photos/1200/200?random=101",
+    "description": "다양한 장르의 음악 커버와 오리지널 곡을 공유하는 채널입니다.",
+    "subscribers": 89200,
+    "videoCount": 156,
+    "isVerified": true,
+    "joinDate": "2020-07-22"
+  },
+  {
+    "id": "channel3",
+    "name": "게임왕 김철수",
+    "handle": "@gameking_cs",
+    "avatar": "https://i.pravatar.cc/150?img=33",
+    "banner": "https://picsum.photos/1200/200?random=102",
+    "description": "인기 게임 리뷰, 공략, 실시간 스트리밍을 진행하는 게임 전문 채널입니다.",
+    "subscribers": 234000,
+    "videoCount": 312,
+    "isVerified": true,
+    "joinDate": "2019-11-05"
+  },
+  {
+    "id": "channel4",
+    "name": "오늘의 요리",
+    "handle": "@today_cook",
+    "avatar": "https://i.pravatar.cc/150?img=44",
+    "banner": "https://picsum.photos/1200/200?random=103",
+    "description": "간단하고 맛있는 집밥 레시피를 소개합니다. 누구나 쉽게 따라할 수 있는 요리 채널!",
+    "subscribers": 45600,
+    "videoCount": 89,
+    "isVerified": false,
+    "joinDate": "2021-05-10"
+  },
+  {
+    "id": "channel5",
+    "name": "여행하는 민지",
+    "handle": "@travel_minji",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "banner": "https://picsum.photos/1200/200?random=104",
+    "description": "세계 곳곳의 여행 브이로그와 맛집 탐방 영상을 올리는 채널입니다.",
+    "subscribers": 67800,
+    "videoCount": 134,
+    "isVerified": true,
+    "joinDate": "2020-01-20"
+  }
+]
